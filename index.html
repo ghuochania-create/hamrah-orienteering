@@ -7,6 +7,11 @@
 <section id="home" class="section active"><div class="grid">
 <div class="card" onclick="show('intro')"><div class="ico">🏃</div><b>آشنایی با اورینتیرینگ</b><small>قوانین، هدف و شیوه مسابقه</small></div>
 <div class="card" onclick="show('map')"><div class="ico">🗺️</div><b>رنگ‌های نقشه</b><small>معانی رنگ‌ها و نمادها</small></div>
+
+<div class="card" onclick="show('symbols')"><div class="ico">🔎</div><b>فرهنگ علائم نقشه</b><small>نمادهای مسیر، آب، سنگ، پوشش و عوارض انسانی</small></div>
+<div class="card" onclick="show('terrain')"><div class="ico">🏞️</div><b>عوارض طبیعی و زمین</b><small>دره، یال، تپه، گودال، باتلاق و صخره</small></div>
+<div class="card" onclick="show('azimuthcalc')"><div class="ico">📐</div><b>محاسبه‌گر آزیموت</b><small>تبدیل زاویه به جهت و تمرین جهت‌یابی</small></div>
+<div class="card" onclick="show('scale')"><div class="ico">📏</div><b>مقیاس و فاصله نقشه</b><small>محاسبه فاصله روی زمین از روی نقشه</small></div>
 <div class="card" onclick="show('contour')"><div class="ico">⛰️</div><b>خطوط میزان</b><small>خواندن پستی‌وبلندی زمین</small></div>
 <div class="card" onclick="show('control')"><div class="ico">🚩</div><b>توصیف کنترل‌ها</b><small>آشنایی با جدول علائم کنترل</small></div>
 <div class="card" onclick="show('compass')"><div class="ico">🧭</div><b>قطب‌نما</b><small>جهت‌ها و آزیموت</small></div>
@@ -38,6 +43,56 @@
 <article class="gear-card"><div class="gear-art"><svg viewBox="0 0 240 150"><path d="M83 27h74l20 22-19 19H83z" fill="#b9c5c3" stroke="#4c5a56" stroke-width="4"/><path d="M94 47 57 90q-8 10 3 19l17 14q9 7 18-2l53-54" fill="#d9e0dc" stroke="#52615b" stroke-width="4"/><path d="M143 67 183 28q9-9 18 0l12 12q9 9 0 18l-40 39" fill="#e04a36" stroke="#92372c" stroke-width="4"/></svg></div><h3>پانچ مکانیکی</h3><p>ابزار دستی ثبت عبور از کنترل است. پانچ روی کارت کنترل، الگوی سوراخ مشخصی ایجاد می‌کند.</p><ul><li>کارت را در محل مخصوص پانچ قرار بده.</li><li>از پانچ همان ایستگاه استفاده کن تا الگوی درست ثبت شود.</li><li>کارت کنترل را تا پایان مسابقه نگه دار.</li></ul></article>
 <article class="gear-card"><div class="gear-art"><svg viewBox="0 0 240 150"><rect x="65" y="32" width="110" height="91" rx="14" fill="#d63c35" stroke="#8e2724" stroke-width="4"/><path d="M93 32v-9q0-12 12-12h30q12 0 12 12v9" fill="none" stroke="#8e2724" stroke-width="7"/><path d="M120 52v50M95 77h50" stroke="#fff" stroke-width="12"/><path d="M30 93q-8-16 7-24l18 11-7 25z" fill="#f1a32c" stroke="#986321" stroke-width="3"/><path d="M194 94q12-15 28-2l-7 22h-20z" fill="#e6e6df" stroke="#64746c" stroke-width="3"/></svg></div><h3>وسایل ایمنی</h3><p>وسایل ایمنی باید با محل، آب‌وهوا و دستور برگزارکننده هماهنگ باشند.</p><ul><li>سوت برای درخواست کمک در شرایط ضروری.</li><li>آب و پوشش متناسب با آب‌وهوا.</li><li>کیف کمک‌های اولیه کوچک و تلفن همراه در صورت مجاز بودن.</li></ul></article>
 </div></section>
+
+<section id="symbols" class="section"><button class="back" onclick="show('home')">بازگشت</button><h2>فرهنگ علائم نقشه جهت‌یابی</h2>
+<p class="muted">این راهنما دسته‌های اصلی نمادهای نقشه استاندارد جهت‌یابی را به زبان ساده توضیح می‌دهد. شکل دقیق هر نماد را با راهنمای نقشه مسابقه تطبیق بده.</p>
+<div class="panel">
+<h3>عوارض آب — آبی</h3>
+<div class="item">دریاچه و برکه: پهنه آبی بسته؛ رودخانه و جویبار: عارضه آبی خطی؛ گودال آب‌دار: فرورفتگی دارای آب؛ باتلاق: زمین اشباع و مرطوب؛ چشمه: محل خروج آب؛ کانال آب: مسیر آب دست‌ساز.</div>
+<h3>پوشش گیاهی — سبز و سفید</h3>
+<div class="item">جنگل سفید: جنگل قابل عبور؛ سبزهای تیره‌تر: پوشش متراکم‌تر و عبور دشوارتر؛ ناحیه درختچه‌ای: پوشش کوتاه و انبوه؛ درخت منفرد: درخت شاخص؛ محدوده پوشش متراکم: مانع یا کندکننده حرکت.</div>
+<h3>زمین باز — زرد</h3>
+<div class="item">چمنزار و زمین باز: فضای بدون پوشش درختی؛ زمین نیمه‌باز: ترکیبی از فضای باز و درختان پراکنده؛ زمین باز با درختان منفرد: فضای قابل تشخیص با درختان پراکنده.</div>
+<h3>سنگ و عوارض صخره‌ای — سیاه و خاکستری</h3>
+<div class="item">صخره و پرتگاه: شکست تند و سنگی؛ تخته‌سنگ: سنگ منفرد شاخص؛ میدان سنگی: تجمع سنگ‌ها؛ زمین سنگلاخی: سطح پوشیده از سنگ؛ دیواره سنگی: مانع خطی سنگی. رنگ و ضخامت نمادها در تشخیص قابلیت عبور اهمیت دارد.</div>
+<h3>عوارض انسانی — معمولاً سیاه</h3>
+<div class="item">ساختمان، جاده، مسیر پیاده‌رو، پل، حصار، دیوار، برج، دکل، خط انتقال و محوطه ساخته‌شده. بعضی عوارض عبورناپذیرند؛ وضعیت عبور را از نماد و راهنمای همان نقشه بررسی کن.</div>
+<h3>شکل زمین — قهوه‌ای</h3>
+<div class="item">خط میزان، خط میزان شاخص، نقطه ارتفاعی، تپه، گودال، فرورفتگی کوچک، شیار، آبراهه خشک، یال و خاکریز از عوارض مهم قهوه‌ای هستند.</div>
+<h3>علائم مسیر مسابقه — ارغوانی</h3>
+<div class="item">مثلث شروع، دایره کنترل، خط اتصال کنترل‌ها، دایره پایان و خطوط یا محدوده‌های ممنوعه از نشانه‌های مسیر مسابقه‌اند.</div>
+<p class="muted">نکته: استانداردهای ISOM و ISSprOM و راهنمای نقشه ممکن است در جزئیات نمادها تفاوت داشته باشند. علائم ممنوعه و عبورناپذیر را همیشه جدی بگیر.</p>
+</div></section>
+
+<section id="terrain" class="section"><button class="back" onclick="show('home')">بازگشت</button><h2>شناخت عوارض طبیعی و شکل زمین</h2>
+<div class="panel">
+<div class="item"><b>تپه:</b> برآمدگی زمین؛ خطوط میزان بسته معمولاً ارتفاع را به سمت مرکز بیشتر نشان می‌دهند.</div>
+<div class="item"><b>گودال:</b> فرورفتگی بسته؛ در نقشه با نشانه‌های مخصوص فرورفتگی مشخص می‌شود.</div>
+<div class="item"><b>یال:</b> بخش کشیده و مرتفع زمین که بین دو شیب یا دره امتداد دارد.</div>
+<div class="item"><b>دره:</b> فرورفتگی کشیده بین بلندی‌ها؛ شکل V خطوط میزان معمولاً به سمت بالادست اشاره می‌کند.</div>
+<div class="item"><b>آبراهه خشک:</b> مسیر طبیعی عبور آب که ممکن است در زمان نقشه‌برداری آب نداشته باشد.</div>
+<div class="item"><b>گردنه:</b> بخش پایین‌تر میان دو بلندی که امکان عبور از بین آن‌ها را نشان می‌دهد.</div>
+<div class="item"><b>زین اسبی:</b> فرورفتگی بین دو قله یا دو برآمدگی.</div>
+<div class="item"><b>پرتگاه:</b> شکست بسیار تند زمین؛ بعضی پرتگاه‌ها عبورناپذیر و خطرناک‌اند.</div>
+<div class="item"><b>باتلاق:</b> زمین خیس یا اشباع از آب؛ قابلیت عبور آن به نماد و شرایط محیط بستگی دارد.</div>
+<div class="item"><b>تراکم خطوط میزان:</b> هرچه خطوط به هم نزدیک‌تر باشند، شیب معمولاً تندتر است؛ فاصله بیشتر معمولاً نشان‌دهنده شیب ملایم‌تر است.</div>
+</div></section>
+
+<section id="azimuthcalc" class="section"><button class="back" onclick="show('home')">بازگشت</button><h2>محاسبه‌گر آزیموت</h2>
+<div class="panel"><p class="muted">زاویه را از شمال و در جهت ساعت‌گرد وارد کن. این ابزار جهت تقریبی را نمایش می‌دهد.</p>
+<label for="azValue">زاویه آزیموت (۰ تا ۳۵۹ درجه)</label><input id="azValue" type="number" min="0" max="359" value="0" style="width:100%;padding:12px;border:1px solid #dce8df;border-radius:10px;font:inherit">
+<button onclick="calcAzimuth()">محاسبه جهت</button><div id="azResult" class="item">جهت: شمال — ۰ درجه</div>
+<hr><h3>تمرین سریع جهت‌ها</h3><p>برای دیدن زاویه‌های اصلی و فرعی، یکی را انتخاب کن.</p>
+<div class="grid"><button onclick="setAz(0)">شمال ۰°</button><button onclick="setAz(45)">شمال‌شرق ۴۵°</button><button onclick="setAz(90)">شرق ۹۰°</button><button onclick="setAz(135)">جنوب‌شرق ۱۳۵°</button><button onclick="setAz(180)">جنوب ۱۸۰°</button><button onclick="setAz(225)">جنوب‌غرب ۲۲۵°</button><button onclick="setAz(270)">غرب ۲۷۰°</button><button onclick="setAz(315)">شمال‌غرب ۳۱۵°</button></div>
+</div></section>
+
+<section id="scale" class="section"><button class="back" onclick="show('home')">بازگشت</button><h2>مقیاس و فاصله روی نقشه</h2>
+<div class="panel"><p class="muted">مقیاس ۱:۱۰٬۰۰۰ یعنی هر ۱ سانتی‌متر روی نقشه برابر ۱۰٬۰۰۰ سانتی‌متر یا ۱۰۰ متر روی زمین است.</p>
+<label for="mapCm">فاصله اندازه‌گیری‌شده روی نقشه (سانتی‌متر)</label><input id="mapCm" type="number" min="0" step="0.1" value="3" style="width:100%;padding:12px;border:1px solid #dce8df;border-radius:10px;font:inherit">
+<label for="mapScale">مقیاس نقشه</label><select id="mapScale" style="width:100%"><option value="4000">۱:۴٬۰۰۰</option><option value="5000">۱:۵٬۰۰۰</option><option value="7500">۱:۷٬۵۰۰</option><option value="10000" selected>۱:۱۰٬۰۰۰</option><option value="15000">۱:۱۵٬۰۰۰</option><option value="10000">۱:۱۰٬۰۰۰</option><option value="15000">۱:۱۵٬۰۰۰</option></select>
+<button onclick="calcScale()">محاسبه فاصله زمینی</button><div id="scaleResult" class="item">۳ سانتی‌متر روی نقشه برابر ۳۰۰ متر روی زمین است.</div>
+<p class="muted">فاصله محاسبه‌شده فاصله مستقیم است؛ طول واقعی مسیر به پیچ‌وخم راه و عوارض زمین بستگی دارد.</p></div></section>
+
 <section id="quiz" class="section"><button class="back" onclick="show('home')">بازگشت</button><h2>آزمون اورینتیرینگ</h2><p id="qtext"></p><div id="answers"></div><p id="feedback" class="muted"></p><button id="next" style="display:none" onclick="nextQ()">سؤال بعدی</button><p id="score" class="muted"></p></section>
 <section id="profile" class="section"><button class="back" onclick="show('home')">بازگشت</button><h2>پروفایل و پشتیبانی</h2><div class="panel"><div class="item"><b>نام برنامه:</b> همراه اورینتیرینگ</div><div class="item"><b>سازنده:</b> علیرضا فیوجی قوچانی</div><div class="item"><b>پشتیبانی واتساپ:</b> 09981512885</div><button onclick="location.href='https://wa.me/989981512885'">ارتباط با پشتیبانی</button><p class="muted">این نسخه آموزشی است؛ اطلاعات پیشرفت تمرین فقط در حافظه مرورگر همین دستگاه نگهداری می‌شود.</p></div></section>
 </main><footer>همراه اورینتیرینگ · سازنده: علیرضا فیوجی قوچانی</footer>
@@ -57,4 +112,8 @@ const qs=[{q:'خطوط میزان چه چیزی را به هم وصل می‌ک�
 function startQuiz(){qi=0;points=0;renderQ()}function renderQ(){done=false;let q=qs[qi];qtext.textContent='سؤال '+(qi+1)+' از '+qs.length+': '+q.q;answers.innerHTML='';q.a.forEach((v,i)=>{let b=document.createElement('button');b.className='option';b.textContent=(i+1)+'. '+v;b.onclick=()=>choose(i,b);answers.appendChild(b)});feedback.textContent='';next.style.display='none';score.textContent='امتیاز: '+points}
 function choose(i,b){if(done)return;done=true;let q=qs[qi];if(i===q.c){points++;b.classList.add('correct');feedback.textContent='آفرین، پاسخ درست است.'}else{b.classList.add('wrong');answers.children[q.c].classList.add('correct');feedback.textContent='پاسخ صحیح مشخص شده است.'}next.style.display='inline-block';score.textContent='امتیاز: '+points}
 function nextQ(){qi++;if(qi>=qs.length){qtext.textContent='آزمون تمام شد؛ امتیاز شما '+points+' از '+qs.length+' است.';answers.innerHTML='';feedback.textContent='برای تکرار، دوباره وارد بخش آزمون شو.';next.style.display='none'}else renderQ()}
+
+function calcAzimuth(){const el=document.getElementById('azValue'),v=Number(el.value);if(!Number.isFinite(v)||v<0||v>359){document.getElementById('azResult').textContent='لطفاً عددی بین ۰ تا ۳۵۹ وارد کن.';return}const names=['شمال','شمال‌شرق','شرق','جنوب‌شرق','جنوب','جنوب‌غرب','غرب','شمال‌غرب'];const idx=Math.round(v/45)%8;document.getElementById('azResult').textContent='جهت تقریبی: '+names[idx]+' — '+v+' درجه';}
+function setAz(v){document.getElementById('azValue').value=v;calcAzimuth()}
+function calcScale(){const cm=Number(document.getElementById('mapCm').value),scale=Number(document.getElementById('mapScale').value),out=document.getElementById('scaleResult');if(!Number.isFinite(cm)||cm<0){out.textContent='فاصله معتبر وارد کن.';return}const m=cm*scale/100;out.textContent=cm+' سانتی‌متر روی نقشه برابر '+(m>=1000?(m/1000).toFixed(2)+' کیلومتر':m.toFixed(1)+' متر')+' روی زمین است.'}
 </script></body></html>
